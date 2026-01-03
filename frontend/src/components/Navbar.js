@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom';
 
 function Navbar() {
   return (
-    <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav className="navbar navbar-expand-lg bms-navbar">
       <div className="container">
-        <Link className="navbar-brand" to="/">
-          <strong>BookMyShow</strong>
+        <Link className="navbar-brand bms-brand" to="/" style={{ fontSize: '28px', fontWeight: '700', letterSpacing: '-0.5px' }}>
+          BookMyShow
         </Link>
         <button
           className="navbar-toggler"
@@ -22,8 +22,13 @@ function Navbar() {
         <div className="collapse navbar-collapse" id="navbarNav">
           <ul className="navbar-nav ms-auto">
             <li className="nav-item">
-              <Link className="nav-link" to="/">
+              <Link className="nav-link bms-nav-link" to="/">
                 Home
+              </Link>
+            </li>
+            <li className="nav-item">
+              <Link className="nav-link bms-nav-link" to="/">
+                Movies
               </Link>
             </li>
           </ul>
